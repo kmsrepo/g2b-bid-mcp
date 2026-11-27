@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "g2b-bid": {
+      "command": "python3",
+      "args": ["/path/to/g2b-bid-mcp/g2b_bid_implicit_mcp.py"],
+      "env": {
+        "G2B_SERVICE_KEY": "YOUR_G2B_SERVICE_KEY",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

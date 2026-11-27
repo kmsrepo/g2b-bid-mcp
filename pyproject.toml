@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "g2b-bid-mcp"
+version = "1.3.0"
+description = "Implicit MCP server for Korea PPS G2B BidPublicInfoService v1.3 (조달청 나라장터 입찰공고정보서비스)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.2.0",
+    "httpx>=0.27.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/kmsrepo/g2b-bid-mcp"
+Repository = "https://github.com/kmsrepo/g2b-bid-mcp"
