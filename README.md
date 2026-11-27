@@ -1,5 +1,7 @@
 # G2B Bid Implicit MCP Server (`g2b-bid-mcp`)
 
+![G2B Bid Implicit MCP Server Banner](./assets/thumbnail.png)
+
 조달청 나라장터 **입찰공고정보서비스 OpenAPI (v1.3, 2026-11-10 개편 기준)**를 위한 **묵시적(Implicit) Model Context Protocol (MCP)** 서버입니다.  
 별도의 HTTP 서버를 띄울 필요 없이 MCP 호스트(Antigravity, Claude Desktop, Cursor, OpenCode 등)가 `stdio` 전송 방식으로 자동 실행합니다.
 

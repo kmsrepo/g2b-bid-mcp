@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="93" viewBox="0 0 248 93">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071226"/>
+      <stop offset="55%" stop-color="#0F2347"/>
+      <stop offset="100%" stop-color="#0A1933"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <linearGradient id="iconBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0891B2"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .ko { font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
+    .mono { font-family: 'Consolas', 'Cascadia Code', sans-serif; }
+  </style>
+
+  <!-- Background -->
+  <rect width="248" height="93" fill="url(#bg)"/>
+  <rect width="248" height="93" fill="url(#glow)"/>
+  <!-- Subtle right decorative ring -->
+  <circle cx="232" cy="18" r="38" fill="none" stroke="#38BDF8" stroke-opacity="0.12" stroke-width="1"/>
+  <circle cx="232" cy="18" r="54" fill="none" stroke="#60A5FA" stroke-opacity="0.07" stroke-width="1"/>
+  <!-- Top Accent Line -->
+  <rect x="0" y="0" width="248" height="3" fill="url(#accent)"/>
+
+  <!-- Left Icon Tile (54x54) -->
+  <g transform="translate(14, 21)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="url(#iconBg)"/>
+    <rect x="0.6" y="0.6" width="52.8" height="52.8" rx="12.4" fill="none" stroke="#BAE6FD" stroke-opacity="0.35" stroke-width="1.2"/>
+    <!-- Document + AI Spark/Node Symbol -->
+    <path d="M16 12 H31 L38 19 V42 H16 Z" fill="#071226" fill-opacity="0.30" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M31 12 V19 H38" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"/>
+    <line x1="21" y1="25" x2="33" y2="25" stroke="#BAE6FD" stroke-width="2" stroke-linecap="round"/>
+    <line x1="21" y1="31" x2="29" y2="31" stroke="#BAE6FD" stroke-width="2" stroke-linecap="round"/>
+    <!-- Live AI Node Dot -->
+    <circle cx="38" cy="38" r="7.5" fill="#071226" stroke="#2DD4BF" stroke-width="1.8"/>
+    <circle cx="38" cy="38" r="3" fill="#2DD4BF"/>
+  </g>
+
+  <!-- Right Text Stack -->
+  <!-- Top Pill -->
+  <g transform="translate(80, 15)">
+    <rect x="0" y="0" width="146" height="17" rx="8.5" fill="#132D54" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="0.9"/>
+    <circle cx="9.5" cy="8.5" r="2.6" fill="#2DD4BF"/>
+    <text x="16.5" y="12" class="mono" font-size="9" font-weight="700" fill="#BAE6FD">G2B OpenAPI v1.3 · MCP</text>
+  </g>
+
+  <!-- Main Title -->
+  <text x="80" y="55" class="ko" font-size="19.5" font-weight="800" fill="#FFFFFF" letter-spacing="-0.6">나라장터 AI 연계</text>
+
+  <!-- Subtitle -->
+  <text x="80" y="76" class="ko" font-size="12.5" font-weight="700" fill="url(#accent)" letter-spacing="-0.3">입찰공고 통합 검색 · 분석</text>
+</svg>
